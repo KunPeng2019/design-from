@@ -7,7 +7,7 @@
 
 ### 演示地址
 
-https://337547038.github.io/vue-form-design/
+https://kunpeng2019.github.io/docs/#/design/form
 
 
 设计器的主要功能：
