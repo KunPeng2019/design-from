@@ -7,7 +7,7 @@
 
 ### 演示地址
 
-https://kunpeng2019.github.io/docs/#/design/form
+https://web-project-code.github.io/design-from
 
 
 设计器的主要功能：
